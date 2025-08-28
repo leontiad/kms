@@ -1,0 +1,1 @@
+{"rustc":6560579996391851404,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[4468123440088164316,"build_script_build",false,26660429294150551]],"local":[{"RerunIfChanged":{"output":"debug/build/crossbeam-utils-621bd5266db3fcb6/output","paths":["no_atomic.rs"]}}],"rustflags":["-L","/opt/homebrew/"],"config":0,"compile_kind":0}

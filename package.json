@@ -1,0 +1,21 @@
+{
+  "name": "phantom-kms",
+  "version": "1.0.0",
+  "description": "Phantom KMS with TEE integration",
+  "main": "tee_server_https_simple.ts",
+  "scripts": {
+    "start": "ts-node tee_server_https_simple.ts",
+    "start:https": "ts-node tee_server_https_simple.ts",
+    "dev": "ts-node --watch tee_server_https_simple.ts",
+    "dev:https": "ts-node --watch tee_server_https_simple.ts"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.17",
+    "@types/node": "^20.0.0"
+  }
+} 

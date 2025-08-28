@@ -1,0 +1,1 @@
+{"rustc":6560579996391851404,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[8569119365930580996,"build_script_build",false,12728439456918513263]],"local":[{"RerunIfChanged":{"output":"debug/build/serde_json-4246f229f58bbb4d/output","paths":["build.rs"]}}],"rustflags":["-L","/opt/homebrew/"],"config":0,"compile_kind":0}
