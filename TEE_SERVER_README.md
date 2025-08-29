@@ -1,4 +1,4 @@
-# TEE Server for Phantom KMS
+# TEE Server for KMS
 
 
 
